@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Maljio</title>
+    <title>Portfolio Evan Darmawan</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -23,14 +23,14 @@
         .delay-400 { animation-delay: 0.4s; }
         
         .gradient-text {
-            background: linear-gradient(to right, #2e4a9e, #152a52);
+            background: linear-gradient(to right, #721e1e, #982a2a);
             -webkit-background-clip: text;
             background-clip: text;
             color: transparent;
         }
 
         .custom-gradient {
-            background: linear-gradient(to right, #2e4a9e, #152a52);
+            background: linear-gradient(to right, #721e1e, #982a2a);
         }
         
         .card-hover-effect {
@@ -53,7 +53,7 @@
             height: 2px;
             bottom: -2px;
             left: 0;
-            background: linear-gradient(to right, #2e4a9e, #152a52);
+            background: linear-gradient(to right, #721e1e, #982a2a);
             transition: width 0.3s ease;
         }
         
@@ -64,6 +64,14 @@
         .active-nav::after {
             width: 100%;
         }
+
+        .gradient {
+            background: linear-gradient(to right, #9e2e2e, #521515);
+        }
+
+        .footer {
+            background: linear-gradient(to right, #511818, #982a2a);   
+        }
         
         .social-icon {
             transition: all 0.3s ease;
@@ -71,6 +79,17 @@
         
         .social-icon:hover {
             transform: translateY(-3px);
+        }
+        
+        .btn-view {
+            background: linear-gradient(to right, #721e1e, #982a2a);
+            color: white;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-view:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(114, 30, 30, 0.3);
         }
     </style>
 </head>
@@ -80,7 +99,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-16 items-center">
                 <div class="flex-shrink-0 flex items-center">
-                    <span class="text-xl font-bold gradient-text">PORTFOLIO</span>
+                    <span class="text-xl font-bold gradient-text">PORTFOLIO EVAN</span>
                 </div>
                 <div class="hidden md:block">
                     <div class="ml-10 flex items-baseline space-x-8">
@@ -97,7 +116,7 @@
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                         </svg>
                     </button>
-                </div>
+                </div>  
             </div>
         </div>
         
@@ -119,15 +138,14 @@
             <!-- Text Content -->
             <div class="animate-fade-in">
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
-                <span class="gradient-text"> Hi, I'm Akmal Zio Muhklis</span>
+                <span class="gradient-text"> Hi, I'm Evan Darmawan</span>
                 </h1>
                 <h2 class="text-2xl md:text-3xl font-semibold text-gray-600 mb-6">
-                    Software Engineer 
+                    Network Engineering
                 </h2>
                 <p class="text-gray-500 mb-8 max-w-lg">
-                    Saya adalah siswa SMK Plus Pelita Nusantara yang berfokus pada Rekayasa Perangkat Lunak. 
-                    Saya terbuka terhadap kesempatan magang atau keterlibatan dalam proyek nyata yang dapat meningkatkan 
-                    pengalaman dan kontribusi saya di dunia industri.
+                    I am a student at SMK Plus Pelita Nusantara majoring in computer network engineering, currently in grade 11. 
+                    Through this internship program, I want to gain valuable work experience and improve my skills in my chosen field.
                 </p>
 
                 <!-- Tombol dipindah ke bawah paragraf -->
@@ -142,7 +160,7 @@
                 <div class="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96">
                     <div class="absolute inset-0 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full blur-xl opacity-30"></div>
                     <div class="relative w-full h-full rounded-full overflow-hidden border-4 border-white shadow-xl">
-                        <img src="foto-saya.jpg" alt="Profile" class="w-full h-full object-cover">
+                        <img src="" alt="Profile" class="w-full h-full object-cover">
                     </div>
                 </div>
             </div>
@@ -159,29 +177,29 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div class="animate-fade-in delay-100">
                 <div class="bg-gray-50 p-6 rounded-xl h-full">
-                    <div class="text-blue-500 mb-4">
+                    <div class="text-red-500 mb-4">
                         <i class="fas fa-user-graduate text-4xl"></i>
                     </div>
                     <h3 class="text-xl font-semibold mb-2">Education</h3>
                     <div class="text-gray-600 space-y-3">
                         <div class="flex items-start">
-                            <div class="w-2 h-2 bg-blue-500 rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                            <div class="w-2 h-2 bg-red-500 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                             <div>
                                 <p class="font-medium">SMK Plus Pelita Nusantara</p>
-                                <p class="text-sm text-gray-500">Software Engineering • 2024 - Present</p>
+                                <p class="text-sm text-gray-500">Network Engineering • 2024 - Present</p>
                             </div>
                         </div>
                         <div class="flex items-start">
-                            <div class="w-2 h-2 bg-blue-500 rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                            <div class="w-2 h-2 bg-red-500 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                             <div>
-                                <p class="font-medium">SMP Negeri 9 Jakarta</p>
+                                <p class="font-medium">SMP Negeri 1 Gunung putri</p>
                                 <p class="text-sm text-gray-500">2021 - 2024</p>
                             </div>
                         </div>
                         <div class="flex items-start">
-                            <div class="w-2 h-2 bg-blue-500 rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                            <div class="w-2 h-2 bg-red-500 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                             <div>
-                                <p class="font-medium">SD Negeri Setu 02</p>
+                                <p class="font-medium">SD Negeri 02 Tlajung Udik</p>
                                 <p class="text-sm text-gray-500">2015 - 2021</p>
                             </div>
                         </div>
@@ -191,7 +209,7 @@
             
             <div class="animate-fade-in delay-200">
                 <div class="bg-gray-50 p-6 rounded-xl h-full">
-                    <div class="text-purple-500 mb-4">
+                    <div class="text-red-500 mb-4">
                         <i class="fas fa-briefcase text-4xl"></i>
                     </div>
                     <h3 class="text-xl font-semibold mb-2">Experience</h3>
@@ -203,12 +221,12 @@
             
             <div class="animate-fade-in delay-300">
                 <div class="bg-gray-50 p-6 rounded-xl h-full">
-                    <div class="text-indigo-500 mb-4">
+                    <div class="text-red-500 mb-4">
                         <i class="fas fa-lightbulb text-4xl"></i>
                     </div>
-                    <h3 class="text-xl font-semibold mb-2">Tujuan masuk RPL</h3>
+                    <h3 class="text-xl font-semibold mb-2">Tujuan masuk TKJ</h3>
                     <p class="text-gray-600">
-                        Saya memilih jurusan Rekayasa Perangkat Lunak karena tertarik mendalami pengembangan website, pembuatan game, dan manajemen database.
+                        Saya memilih jurusan Teknik Komputer dan Jaringan karena tertarik mendalami jaringan komputer, konfigurasi perangkat jaringan, dan troubleshooting jaringan.
                     </p>
                 </div>
             </div>
@@ -227,121 +245,80 @@
             <div class="animate-fade-in delay-100 card-hover-effect">
                 <div class="bg-white p-6 rounded-xl shadow-sm h-full flex flex-col items-center text-center">
                     <div class="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mb-4">
-                        <i class="fab fa-html5 text-3xl text-orange-500"></i>
+                        <i class="fas fa-network-wired text-3xl text-blue-500"></i>
                     </div>
-                    <h3 class="font-semibold mb-2">HTML5</h3>
-                    <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
-                        <div class="bg-orange-500 h-2 rounded-full" style="width: 70%"></div>
-                    </div>
-                    <p class="text-sm text-gray-500">Intermediate</p>
+                    <h3 class="font-semibold mb-2">Mikrotik</h3>
+                    <p class="text-sm text-gray-500">Network Configuration</p>
                 </div>
             </div>
             
             <div class="animate-fade-in delay-200 card-hover-effect">
                 <div class="bg-white p-6 rounded-xl shadow-sm h-full flex flex-col items-center text-center">
                     <div class="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mb-4">
-                        <i class="fab fa-css3-alt text-3xl text-blue-500"></i>
+                        <i class="fas fa-broadcast-tower text-3xl text-green-500"></i>
                     </div>
-                    <h3 class="font-semibold mb-2">CSS3</h3>
-                    <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
-                        <div class="bg-blue-500 h-2 rounded-full" style="width: 70%"></div>
-                    </div>
-                    <p class="text-sm text-gray-500">Intermediate</p>
+                    <h3 class="font-semibold mb-2">Fiber Optics</h3>
+                    <p class="text-sm text-gray-500">Installation & Maintenance</p>
                 </div>
             </div>
             
             <div class="animate-fade-in delay-300 card-hover-effect">
                 <div class="bg-white p-6 rounded-xl shadow-sm h-full flex flex-col items-center text-center">
                     <div class="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mb-4">
-                        <i class="fab fa-js text-3xl text-yellow-500"></i>
+                        <i class="fas fa-microchip text-3xl text-yellow-500"></i>
                     </div>
-                    <h3 class="font-semibold mb-2">JavaScript</h3>
-                    <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
-                        <div class="bg-yellow-500 h-2 rounded-full" style="width: 40%"></div>
-                    </div>
-                    <p class="text-sm text-gray-500">Beginner</p>
+                    <h3 class="font-semibold mb-2">Electronics</h3>
+                    <p class="text-sm text-gray-500">Circuit Design & Repair</p>
                 </div>
             </div>
             
             <div class="animate-fade-in delay-100 card-hover-effect">
                 <div class="bg-white p-6 rounded-xl shadow-sm h-full flex flex-col items-center text-center">
                     <div class="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mb-4">
-                        <i class="fab fa-php text-3xl text-purple-500"></i>
+                        <i class="fas fa-desktop text-3xl text-purple-500"></i>
                     </div>
-                    <h3 class="font-semibold mb-2">PHP</h3>
-                    <div class="w-full bg-purple-200 rounded-full h-2 mb-2">
-                        <div class="bg-purple-500 h-2 rounded-full" style="width: 60%"></div>
-                    </div>
-                    <p class="text-sm text-gray-500">Intermediate</p>
+                    <h3 class="font-semibold mb-2">Hardware</h3>
+                    <p class="text-sm text-gray-500">PC Assembly & Troubleshooting</p>
                 </div>
             </div>
             
             <div class="animate-fade-in delay-200 card-hover-effect">
                 <div class="bg-white p-6 rounded-xl shadow-sm h-full flex flex-col items-center text-center">
                     <div class="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mb-4">
-                        <i class="fab fa-python text-3xl text-blue-600"></i>
+                        <i class="fas fa-clock text-3xl text-red-500"></i>
                     </div>
-                    <h3 class="font-semibold mb-2">Python</h3>
-                    <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
-                        <div class="bg-blue-600 h-2 rounded-full" style="width: 40%"></div>
-                    </div>
-                    <p class="text-sm text-gray-500">Beginner</p>
+                    <h3 class="font-semibold mb-2">Time Management</h3>
+                    <p class="text-sm text-gray-500">Efficient Task Planning</p>
                 </div>
             </div>
             
-            <!-- Laravel -->
             <div class="animate-fade-in delay-300 card-hover-effect">
                 <div class="bg-white p-6 rounded-xl shadow-sm h-full flex flex-col items-center text-center">
                     <div class="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mb-4">
-                        <i class="fab fa-laravel text-3xl text-red-500"></i>
+                        <i class="fas fa-users text-3xl text-teal-500"></i>
                     </div>
-                    <h3 class="font-semibold mb-2">Laravel</h3>
-                    <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
-                        <div class="bg-red-500 h-2 rounded-full" style="width: 50%"></div>
-                    </div>
-                    <p class="text-sm text-gray-500">Intermediate</p>
+                    <h3 class="font-semibold mb-2">Team Work</h3>
+                    <p class="text-sm text-gray-500">Collaboration & Communication</p>
                 </div>
             </div>
             
-            <!-- UI Design (Tetap dipertahankan) -->
             <div class="animate-fade-in delay-100 card-hover-effect">
                 <div class="bg-white p-6 rounded-xl shadow-sm h-full flex flex-col items-center text-center">
                     <div class="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mb-4">
-                        <i class="fas fa-palette text-3xl text-pink-500"></i>
+                        <i class="fas fa-server text-3xl text-indigo-500"></i>
                     </div>
-                    <h3 class="font-semibold mb-2">UI Design</h3>
-                    <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
-                        <div class="bg-pink-500 h-2 rounded-full" style="width: 95%"></div>
-                    </div>
-                    <p class="text-sm text-gray-500">Expert</p>
+                    <h3 class="font-semibold mb-2">Server Management</h3>
+                    <p class="text-sm text-gray-500">Setup & Maintenance</p>
                 </div>
             </div>
             
-            <!-- Canva -->
             <div class="animate-fade-in delay-200 card-hover-effect">
                 <div class="bg-white p-6 rounded-xl shadow-sm h-full flex flex-col items-center text-center">
                     <div class="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mb-4">
-                        <i class="fab fa-canva text-3xl text-teal-500"></i>
+                        <i class="fas fa-shield-alt text-3xl text-orange-500"></i>
                     </div>
-                    <h3 class="font-semibold mb-2">Canva</h3>
-                    <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
-                        <div class="bg-teal-500 h-2 rounded-full" style="width: 80%"></div>
-                    </div>
-                    <p class="text-sm text-gray-500">Advanced</p>
-                </div>
-            </div>
-            
-            <!-- Photoshop -->
-            <div class="animate-fade-in delay-300 card-hover-effect">
-                <div class="bg-white p-6 rounded-xl shadow-sm h-full flex flex-col items-center text-center">
-                    <div class="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mb-4">
-                        <i class="fab fa-adobe text-3xl text-blue-400"></i>
-                    </div>
-                    <h3 class="font-semibold mb-2">Photoshop</h3>
-                    <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
-                        <div class="bg-blue-400 h-2 rounded-full" style="width: 50%"></div>
-                    </div>
-                    <p class="text-sm text-gray-500">Intermediate</p>
+                    <h3 class="font-semibold mb-2">Network Security</h3>
+                    <p class="text-sm text-gray-500">Firewall & Protection</p>
                 </div>
             </div>
         </div>
@@ -355,71 +332,51 @@
         </div>
             
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Project 1 -->
+            <!-- Project 1 - Pembuatan Drone -->
             <div class="animate-fade-in delay-100 card-hover-effect">
                 <div class="bg-white rounded-xl overflow-hidden shadow-sm h-full flex flex-col">
                     <div class="relative h-48 overflow-hidden">
-                        <img src="kalkulatorpy.jpg" 
+                        <img src="projek1evan.jpg" 
                              alt="Project 1" class="w-full h-full object-cover transition duration-500 hover:scale-105">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
                         <div class="absolute bottom-4 left-4">
-                            <span class="bg-blue-500 text-white text-xs font-medium px-2.5 py-0.5 rounded">Python</span>
+                            <span class="bg-red-500 text-white text-xs font-medium px-2.5 py-0.5 rounded">Drone</span>
                         </div>
                     </div>
-                    <div class="p-6 flex-grow">
-                        <h3 class="text-xl font-semibold mb-2">Kalkulator Python</h3>
-                        <p class="text-gray-600 mb-4">
-                           Sebuah projek kalkulator yang di buat dengan menggunakan bahasa Python.
-                        </p>
-                        <a href="https://github.com/wahyupratama12/pyhton-project.git" class="text-gray-400 hover:text-gray-600">
-                            <i class="fab fa-github"></i>
-                        </a>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-semibold mb-2">Pembuatan Drone</h3>
+                        <p class="text-gray-600 mb-4 flex-grow">
+                            Drone serbaguna dengan frame F330 yang kokoh dan ringkas. Dilengkapi motor 1000KV/1100KV, ESC 30A, girosensor, dan GPS untuk performa optimal dan navigasi otonom.                        </p>
+                        <div class="mt-auto">
+                            <a href="project-drone.html" class="btn-view px-4 py-2 rounded-lg font-medium inline-block w-full text-center">
+                                View Project
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
             
-            <!-- Project 2 -->
+            <!-- Project 2 - Instalasi Fiber Optic -->
             <div class="animate-fade-in delay-200 card-hover-effect">
                 <div class="bg-white rounded-xl overflow-hidden shadow-sm h-full flex flex-col">
                     <div class="relative h-48 overflow-hidden">
-                        <img src="MaljioPhone.jpg" 
+                        <img src="project-tkj2.jpg" 
                              alt="Project 2" class="w-full h-full object-cover transition duration-500 hover:scale-105">
                         <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
                         <div class="absolute bottom-4 left-4">
-                            <span class="bg-red-500 text-white text-xs font-medium px-2.5 py-0.5 rounded">laravel</span>
+                            <span class="bg-green-500 text-white text-xs font-medium px-2.5 py-0.5 rounded">Not Found</span>
                         </div>
                     </div>
-                    <div class="p-6 flex-grow">
-                        <h3 class="text-xl font-semibold mb-2">Online Store</h3>
-                        <p class="text-gray-600 mb-4">
-                            Sebuah project online store dengan menggunakan framework laravel dan tambahan crud.
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-semibold mb-2">Not Found</h3>
+                        <p class="text-gray-600 mb-4 flex-grow">
+                            Not Found
                         </p>
-                        <a href="https://github.com/wahyupratama12/laravel-crud" class="text-gray-400 hover:text-gray-600">
-                            <i class="fab fa-github"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Project 3 -->
-            <div class="animate-fade-in delay-200 card-hover-effect">
-                <div class="bg-white rounded-xl overflow-hidden shadow-sm h-full flex flex-col">
-                    <div class="relative h-48 overflow-hidden">
-                        <img src="jam-digital.jpg" 
-                             alt="Project 2" class="w-full h-full object-cover transition duration-500 hover:scale-105">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
-                        <div class="absolute bottom-4 left-4">
-                            <span class="bg-yellow-500 text-white text-xs font-medium px-2.5 py-0.5 rounded">JavaScript</span>
+                        <div class="mt-auto">
+                            <a href="project-fiber.html" class="btn-view px-4 py-2 rounded-lg font-medium inline-block w-full text-center">
+                                View Project
+                            </a>
                         </div>
-                    </div>
-                    <div class="p-6 flex-grow">
-                        <h3 class="text-xl font-semibold mb-2">Jam Digital</h3>
-                        <p class="text-gray-600 mb-4">
-                            Projek ini adalah jam digital sederhana yang dibuat dengan menggunakan HTML, CSS, dan JavaScript.
-                        </p>
-                        <a href="https://github.com/wahyupratama12/laravel-crud" class="text-gray-400 hover:text-gray-600">
-                            <i class="fab fa-github"></i>
-                        </a>
                     </div>
                 </div>
             </div>
@@ -437,7 +394,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
             <!-- Contact Form -->
             <div class="animate-fade-in delay-100">
-                <form action="https://formsubmit.co/zioakmal23@gmail.com" method="POST" class="space-y-4">
+                <form action="https://formsubmit.co/ervandarmawan077@gmail.com" method="POST" class="space-y-4">
                     <input type="hidden" name="_subject" value="Pesan baru dari portfolio website!">
                     <input type="hidden" name="_template" value="table">
                     <input type="hidden" name="_captcha" value="false">
@@ -461,22 +418,22 @@
                     
                     <div class="space-y-4 mb-8">
                         <div class="flex items-center">
-                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mr-4">
-                                <i class="fas fa-envelope text-blue-500"></i>
+                            <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-red-500"></i>
                             </div>
                             <div>
                                 <p class="text-gray-600">Email</p>
-                                <p class="font-medium">zioakmal23@gmail.com</p>
+                                <p class="font-medium">ervandarmawan077@gmail.com</p>
                             </div>
                         </div>
                         
                         <div class="flex items-center">
-                            <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-4">
-                                <i class="fas fa-phone text-green-500"></i>
+                            <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-red-500"></i>
                             </div>
                             <div>
                                 <p class="text-gray-600">WhatsApp</p>
-                                <p class="font-medium">+62 858-9319-1990</p>
+                                <p class="font-medium">+62 813-9806-7643</p>
                             </div>
                         </div>
                         
@@ -486,7 +443,7 @@
                             </div>
                             <div>
                                 <p class="text-gray-600">Address</p>
-                                <p class="font-medium">Cibinong, Bogor, Indonesia</p>
+                                <p class="font-medium">Gunung putri, bogor, indonesia</p>
                             </div>
                         </div>
                     </div>
@@ -494,15 +451,15 @@
                     <div>
                         <h4 class="text-lg font-semibold mb-4">Let's Connect</h4>
                         <div class="flex space-x-4">
-                            <a href="https://github.com/akmalzio" target="_blank" 
+                            <a href="#" target="_blank" 
                                class="social-icon bg-gray-800 text-white w-12 h-12 rounded-full flex items-center justify-center hover:bg-gray-700">
                                 <i class="fab fa-github"></i>
                             </a>
-                            <a href="https://wa.me/6285893191990" target="_blank" 
+                            <a href="https://wa.me/6281398067643" target="_blank" 
                                class="social-icon bg-green-500 text-white w-12 h-12 rounded-full flex items-center justify-center hover:bg-green-600">
                                 <i class="fab fa-whatsapp"></i>
                             </a>
-                            <a href="https://www.instagram.com/malljioo" target="_blank" 
+                            <a href="#" target="_blank" 
                                class="social-icon bg-pink-500 text-white w-12 h-12 rounded-full flex items-center justify-center hover:bg-pink-600">
                                 <i class="fab fa-instagram"></i>
                             </a>
@@ -514,14 +471,14 @@
     </section>
 
     <!-- Footer -->
-    <footer class="w-full bg-gray-900 text-gray-300">
+    <footer class="w-full footer text-gray-300">
         <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-12">
             
             <!-- Brand -->
             <div>
-                <h3 class="text-white text-xl font-bold mb-4">PORTFOLIO MALJIO</h3>
+                <h3 class="text-white text-xl font-bold mb-4">PORTFOLIO EVAN</h3>
                 <p class="text-gray-400">
-                    Creating digital experiences that are intuitive, accessible, and delightful for users.
+                    Creating reliable network solutions and maintaining optimal connectivity for modern digital needs.
                 </p>
             </div>
 
@@ -540,10 +497,10 @@
             <div>
                 <h3 class="text-white text-lg font-semibold mb-4">Services</h3>
                 <ul class="space-y-2">
-                    <li>Web Development</li>
-                    <li>UI/UX Design</li>
-                    <li>Mobile Apps</li>
-                    <li>Consulting</li>
+                    <li>Network Installation</li>
+                    <li>Hardware Troubleshooting</li>
+                    <li>Fiber Optic Splicing</li>
+                    <li>Network Security</li>
                 </ul>
             </div>
 
@@ -553,12 +510,12 @@
                 <p class="text-gray-400 mb-4">
                     Subscribe to my newsletter for the latest updates and insights.
                 </p>
-            <form action="https://formsubmit.co/zioakmal23@gmail.com" method="POST" class="flex">
+            <form action="https://formsubmit.co/ervandarmawan077@gmail.com" method="POST" class="flex">
                 <input type="hidden" name="_subject" value="New Newsletter Subscription">
                 <input type="hidden" name="_template" value="table">
                 <input type="email" name="email" placeholder="Your email" required
                     class="w-full px-4 py-2 rounded-l-lg focus:outline-none text-gray-900">
-                <button type="submit" class="custom-gradient hover:bg-blue-700 px-4 py-2 rounded-r-lg text-white">
+                <button type="submit" class="gradient hover:bg-blue-700 px-4 py-2 rounded-r-lg text-white">
                     ➤
                 </button>
             </form>
@@ -566,9 +523,9 @@
         </div>
 
         <!-- Bottom -->
-        <div class="border-t border-gray-700 py-6">
-            <div class="max-w-7xl mx-auto px-6 text-center text-gray-500">
-                <p>© 2025 Akmal Zio Muhklis. All rights reserved.</p>
+        <div class="border-t border-gray-500 py-6">
+            <div class="max-w-7xl mx-auto px-6 text-center text-gray-300">
+                <p>© 2025 Evan Darmawan. All rights reserved.</p>
                 <div class="mt-2 space-x-6">
                     <a href="#" class="hover:text-white">Privacy Policy</a>
                     <a href="#" class="hover:text-white">Terms of Service</a>
@@ -578,7 +535,7 @@
     </footer>
 
     <!-- Back to Top Button -->
-    <button id="back-to-top" class="fixed bottom-8 right-8 custom-gradient text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center opacity-0 invisible transition-all duration-300">
+    <button id="back-to-top" class="fixed bottom-8 right-8 gradient text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center opacity-0 invisible transition-all duration-300">
         <i class="fas fa-arrow-up"></i>
     </button>
 
@@ -655,4 +612,4 @@
         });
     </script>
 </body>
-</html>
+</html> 
